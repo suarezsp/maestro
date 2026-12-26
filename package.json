@@ -4,7 +4,7 @@
   "version": "0.1.0",
   "packageManager": "pnpm@11.22.0",
   "type": "module",
-  "description": "Morse Technologies UI library: animated, accessible React atoms.",
+  "description": "Morse Technologies UI library: 91 animated, accessible React components (34 atoms, 31 molecules, 26 organisms).",
   "files": [
     "dist",
     "LICENSE",

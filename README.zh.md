@@ -110,7 +110,7 @@ export function SaveAction() {
 }
 ```
 
-> **说明：** Maestro 是 `@morse` 命名空间下的 MIT 开源公共包。组件依赖 Hooks 与浏览器 API，请在客户端渲染（服务端渲染尚未完成完整审计）。
+> **说明：** Maestro 是 `@morse` 命名空间下的 MIT 开源公共包。组件是依赖 Hooks 与浏览器 API 实现交互的客户端组件，但对 SSR 与水合（hydration）是安全的：每个组件都通过 `src/test/ssr.audit.test.tsx` 中的 `renderToString` 审计，该测试会随 `pnpm test` 一并运行。
 
 ---
 
