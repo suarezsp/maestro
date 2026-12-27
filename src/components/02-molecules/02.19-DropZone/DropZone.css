@@ -131,6 +131,12 @@
   color: var(--text-secondary);
   cursor: pointer;
 }
+/* Hit area >= 44px; subtract --border-width because absolute insets start at the padding box. */
+.m-dropzone-remove::after {
+  content: '';
+  position: absolute;
+  inset: min(0px, calc((var(--control-xs) - var(--hit-target)) / 2 - var(--border-width)));
+}
 .m-dropzone-remove:hover {
   color: var(--text-primary);
 }

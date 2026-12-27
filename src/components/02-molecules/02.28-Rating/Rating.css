@@ -38,12 +38,19 @@
   color: inherit;
   cursor: pointer;
 }
+/* With half-stars, give each item 48px (2 x 24px) so both halves meet WCAG 2.5.8 without overlapping. */
+.m-rating-item:has(> .m-rating-hit:nth-child(2)) {
+  min-inline-size: calc(var(--space-5) * 2);
+}
+.m-rating-item > .m-rating-hit:last-child:not(:only-child) {
+  inline-size: 100%;
+}
 .m-rating-item > .m-rating-hit:first-child:not(:only-child) {
   position: absolute;
   inset-inline-start: 0;
   inline-size: 50%;
   block-size: 100%;
-  min-inline-size: 0;
+  min-inline-size: var(--space-5);
 }
 @keyframes m-rating-in {
   from {

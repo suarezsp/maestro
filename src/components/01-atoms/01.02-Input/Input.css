@@ -35,6 +35,7 @@
   }
 }
 .m-field-clear {
+  position: relative;
   flex: none;
   display: grid;
   place-items: center;
@@ -50,6 +51,12 @@
   transition:
     color var(--dur-fast) var(--ease-out),
     background-color var(--dur-fast) var(--ease-out);
+}
+/* Hit area >= 44px (matching .m-pw-toggle and .m-num-step) */
+.m-field-clear::after {
+  content: '';
+  position: absolute;
+  inset: min(0px, calc((var(--control-xs) - var(--hit-target)) / 2));
 }
 .m-field-clear:hover {
   color: var(--text-primary);

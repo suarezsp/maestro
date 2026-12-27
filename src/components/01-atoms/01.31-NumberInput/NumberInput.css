@@ -44,7 +44,8 @@
 .m-num-step::after {
   content: '';
   position: absolute;
-  inset: min(0px, calc((var(--control-xs) - var(--hit-target)) / 2));
+  /* Subtract --border-width because absolute insets start at the padding box. */
+  inset: min(0px, calc((var(--control-xs) - var(--hit-target)) / 2 - var(--border-width)));
 }
 @media (hover: hover) {
   .m-num-step:hover:not(:disabled) {

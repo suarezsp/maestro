@@ -42,7 +42,8 @@
 .m-pagination-item::after {
   content: '';
   position: absolute;
-  inset: min(0px, calc((var(--page-size) - var(--hit-target)) / 2));
+  /* Subtract --border-width because absolute insets start at the padding box. */
+  inset: min(0px, calc((var(--page-size) - var(--hit-target)) / 2 - var(--border-width)));
 }
 .m-pagination-step {
   padding: 0;

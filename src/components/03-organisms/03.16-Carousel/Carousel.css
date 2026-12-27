@@ -35,9 +35,11 @@
 .m-carousel-dots {
   display: inline-flex;
   align-items: center;
-  gap: var(--space-2);
+  /* Centers are 8px dot + 16px gap = 24px apart so 24x24 hit areas touch without overlapping (WCAG 2.5.8). */
+  gap: var(--space-4);
 }
 .m-carousel-dot {
+  position: relative;
   inline-size: var(--space-2);
   block-size: var(--space-2);
   padding: 0;
@@ -46,6 +48,12 @@
   background: var(--border-default);
   cursor: pointer;
   transition: background-color var(--dur-fast) var(--ease-out);
+}
+/* Hit area = 24x24px (WCAG 2.5.8) while keeping the 8px visual dot. */
+.m-carousel-dot::after {
+  content: '';
+  position: absolute;
+  inset: calc((var(--space-2) - var(--space-5)) / 2);
 }
 .m-carousel-dot[aria-current='true'] {
   background: var(--primary-9);

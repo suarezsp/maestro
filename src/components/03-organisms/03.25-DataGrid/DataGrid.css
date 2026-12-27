@@ -137,6 +137,14 @@
   background: transparent;
   cursor: col-resize;
 }
+/* Expand pointer target to 24px inline without clipping against .m-datagrid-th overflow: hidden. */
+.m-datagrid-resize::after {
+  content: '';
+  position: absolute;
+  inset-block: 0;
+  inset-inline-end: 0;
+  inset-inline-start: calc(var(--space-2) - var(--space-5));
+}
 .m-datagrid-resize:hover,
 .m-datagrid-resize:focus-visible {
   background: var(--primary-9);
