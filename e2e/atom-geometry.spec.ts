@@ -131,6 +131,13 @@ for (const dpr of [1, 2] as const) {
     }) => {
       await openShowcase(page, { reduced: true });
       await settleMotion(page);
+      // Finish any finite CSS entrance animations (e.g. m-badge-pop spring scale) before measuring geometry.
+      await page.evaluate(() => {
+        for (const anim of document.getAnimations()) {
+          const timing = anim.effect?.getComputedTiming();
+          if (timing && timing.iterations !== Infinity) anim.finish();
+        }
+      });
 
       const data = await page.evaluate(() => {
         const piQ = Math.PI / 4;
