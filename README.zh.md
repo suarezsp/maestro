@@ -110,7 +110,7 @@ export function SaveAction() {
 }
 ```
 
-> **说明：** Maestro 是 `@morse` 命名空间下的 MIT 开源公共包。组件依赖 Hooks 与浏览器 API，请在客户端渲染（服务端渲染尚未完成完整审计）。
+> **说明：** Maestro 是 `@morse` 命名空间下的 MIT 开源公共包。所有组件均已通过 `renderToString` 完成 SSR 与水合安全审计（`src/test/ssr.audit.test.tsx`）；交互式组件依赖 Hooks 与浏览器 API，请在消费端作为客户端组件使用。
 
 ---
 

@@ -27,7 +27,7 @@ jobs:
       - run: pnpm install --frozen-lockfile --no-runtime
       - run: pnpm build:storybook
       # Pages steps only run when the ENABLE_GITHUB_PAGES repository variable is 'true':
-      # this private repo has GitHub Pages disabled, so configure-pages would fail the build.
+      # GitHub Pages is currently disabled on this repository, so configure-pages would fail the build.
       # Set the variable to 'true' once Pages is enabled to publish Storybook again.
       - uses: actions/configure-pages@v5
         if: vars.ENABLE_GITHUB_PAGES == 'true'

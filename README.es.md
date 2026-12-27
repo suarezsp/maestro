@@ -110,7 +110,7 @@ export function SaveAction() {
 }
 ```
 
-> **Nota:** Maestro es un paquete público con licencia MIT bajo el scope `@morse`. Los componentes usan hooks y APIs del navegador, por lo que deben renderizarse en el cliente (el renderizado en servidor aún no está auditado).
+> **Nota:** Maestro es un paquete público con licencia MIT bajo el scope `@morse`. La seguridad de SSR e hidratación está auditada para todos los componentes con `renderToString` (`src/test/ssr.audit.test.tsx`); los componentes interactivos usan hooks y APIs del navegador, así que márcalos como componentes de cliente.
 
 ---
 

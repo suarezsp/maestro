@@ -110,7 +110,7 @@ export function SaveAction() {
 }
 ```
 
-> **Note:** Maestro is a public MIT package under the `@morse` scope. Components rely on hooks and browser APIs, so render them on the client (server rendering is not audited yet).
+> **Note:** Maestro is a public MIT package under the `@morse` scope. SSR and hydration safety are audited for every component with `renderToString` (`src/test/ssr.audit.test.tsx`); interactive components rely on hooks and browser APIs, so mark consuming modules as client components.
 
 ---
 
