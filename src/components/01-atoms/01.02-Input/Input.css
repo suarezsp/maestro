@@ -63,8 +63,8 @@
   background: var(--bg-raised);
 }
 .m-field-clear:focus-visible {
-  outline: var(--focus-ring-width, 2px) solid var(--input-border-focus);
-  outline-offset: 1px;
+  outline: var(--focus-width) solid var(--input-border-focus);
+  outline-offset: var(--focus-offset);
 }
 @keyframes m-clear-in {
   from {
