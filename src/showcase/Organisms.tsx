@@ -154,7 +154,7 @@ function AccountSection({ theme, setTheme }: { theme: Theme; setTheme: (t: Theme
         <Button size="sm" shape="pill" variant="soft" iconStart="plus">
           Crear
         </Button>
-        <AccountMenu name="Nefer Labrada" items={accountItems(theme, setTheme)} />
+        <AccountMenu name="Alex Rivera" items={accountItems(theme, setTheme)} />
         <Menu
           trigger={
             <Button variant="outline" iconEnd="chevron-down">
@@ -233,7 +233,7 @@ function TopbarSection({ theme, setTheme }: { theme: Theme; setTheme: (t: Theme)
               <Button size="sm" shape="pill" variant="soft" iconStart="plus">
                 Crear
               </Button>
-              <AccountMenu name="Nefer Labrada" items={accountItems(theme, setTheme)} />
+              <AccountMenu name="Alex Rivera" items={accountItems(theme, setTheme)} />
             </>
           }
         />
@@ -281,7 +281,7 @@ function TopbarSection({ theme, setTheme }: { theme: Theme; setTheme: (t: Theme)
           items={folderItems}
           current={a}
           onNavigate={go(setA)}
-          actions={<AccountMenu name="Nefer Labrada" items={accountItems(theme, setTheme)} />}
+          actions={<AccountMenu name="Alex Rivera" items={accountItems(theme, setTheme)} />}
         />
       </div>
     </Section>
@@ -293,8 +293,8 @@ function SidebarSection({ theme, setTheme }: { theme: Theme; setTheme: (t: Theme
   const [d, setD] = useState('fenix');
   const footer = (
     <AccountMenu
-      name="Nefer Labrada"
-      detail="nefer@morse.es"
+      name="Alex Rivera"
+      detail="alex@example.com"
       showName
       placement="top-start"
       items={accountItems(theme, setTheme)}
@@ -536,7 +536,7 @@ export function AppDemo({ theme, setTheme }: { theme: Theme; setTheme: (t: Theme
             <Button size="sm" shape="pill" variant="soft" iconStart="plus">
               Crear
             </Button>
-            <AccountMenu name="Nefer Labrada" items={accountItems(theme, setTheme)} />
+            <AccountMenu name="Alex Rivera" items={accountItems(theme, setTheme)} />
           </>
         }
       />
@@ -550,8 +550,8 @@ export function AppDemo({ theme, setTheme }: { theme: Theme; setTheme: (t: Theme
           joinTo={main}
           footer={
             <AccountMenu
-              name="Nefer Labrada"
-              detail="nefer@morse.es"
+              name="Alex Rivera"
+              detail="alex@example.com"
               showName
               placement="top-start"
               items={accountItems(theme, setTheme)}
@@ -582,7 +582,7 @@ export function AppDemo({ theme, setTheme }: { theme: Theme; setTheme: (t: Theme
           <div className="sc-grid">
             <Card title="Pendientes">3 facturas por cobrar · 4.820 €</Card>
             <Card title="Este trimestre">12 emitidas · 21.300 €</Card>
-            <Card title="Clientes">Alas del Norte, Infoxes, Tyrma</Card>
+            <Card title="Clientes">Acme, Globex, Initech</Card>
           </div>
         </main>
       </div>

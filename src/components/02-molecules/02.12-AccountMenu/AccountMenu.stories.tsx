@@ -6,8 +6,8 @@ const meta = {
   component: AccountMenu,
   tags: ['autodocs'],
   args: {
-    name: 'Nefer Labrada',
-    detail: 'nefer@morsetechnologies.es',
+    name: 'Alex Rivera',
+    detail: 'alex@example.com',
     showName: true,
     items: [
       { id: 'profile', label: 'Profile', onSelect: () => {} },

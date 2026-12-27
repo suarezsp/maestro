@@ -368,7 +368,7 @@ function DialogSection() {
           )}
         >
           <Field hint="Entre 3 y 40 caracteres">
-            <Input label="Nombre" defaultValue="Alas del Norte" />
+            <Input label="Nombre" defaultValue="Acme Corp" />
           </Field>
         </Dialog>
         <Dialog
@@ -411,7 +411,7 @@ function CardSection() {
         <Card
           href="#mol-card"
           eyebrow="Proyecto · Industria"
-          title="Alas del Norte"
+          title="Acme Corp"
           description="12 facturas este trimestre, 3 pendientes de cobro."
           footer={
             <>

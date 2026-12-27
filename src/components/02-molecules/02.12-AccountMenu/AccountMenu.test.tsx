@@ -9,7 +9,7 @@ describe('AccountMenu', () => {
     const out = vi.fn();
     const { baseElement } = render(
       <AccountMenu
-        name="Nefer Labrada"
+        name="Alex Rivera"
         items={[
           { id: 'p', label: 'Perfil', icon: 'user', current: true },
           { id: 's', label: 'Ajustes', icon: 'settings' },
@@ -18,7 +18,7 @@ describe('AccountMenu', () => {
         ]}
       />,
     );
-    const btn = screen.getByRole('button', { name: 'Account: Nefer Labrada' });
+    const btn = screen.getByRole('button', { name: 'Account: Alex Rivera' });
     await userEvent.click(btn);
     expect(btn).toHaveAttribute('aria-expanded', 'true');
     expect(await screen.findByRole('menuitem', { name: 'Perfil' })).toHaveAttribute('aria-current', 'page');
@@ -31,9 +31,9 @@ describe('AccountMenu', () => {
 
   it('showName keeps the visible name inside the accessible name (2.5.3)', () => {
     render(
-      <AccountMenu name="Nefer Labrada" detail="nefer@morse.es" showName items={[{ id: 'p', label: 'Perfil' }]} />,
+      <AccountMenu name="Alex Rivera" detail="alex@example.com" showName items={[{ id: 'p', label: 'Perfil' }]} />,
     );
-    const btn = screen.getByRole('button', { name: /Nefer Labrada/ });
-    expect(btn).toHaveTextContent('nefer@morse.es');
+    const btn = screen.getByRole('button', { name: /Alex Rivera/ });
+    expect(btn).toHaveTextContent('alex@example.com');
   });
 });

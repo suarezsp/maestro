@@ -88,7 +88,7 @@ export function Transitions() {
         <Input
           label="Buscar factura"
           clearable
-          defaultValue="Factura marzo cliente Politer"
+          defaultValue="Factura marzo cliente demo"
           wrapperClassName="sc-trans-input"
         />
       </Row>

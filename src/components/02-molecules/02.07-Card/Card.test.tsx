@@ -11,7 +11,7 @@ describe('Card', () => {
     const { container } = render(
       <Card
         href="/proyectos/alas"
-        title="Alas del Norte"
+        title="Acme Corp"
         eyebrow="Proyecto"
         description="12 facturas · 3 pendientes"
         actions={
@@ -21,9 +21,9 @@ describe('Card', () => {
         }
       />,
     );
-    const link = screen.getByRole('link', { name: 'Alas del Norte' });
+    const link = screen.getByRole('link', { name: 'Acme Corp' });
     expect(link).toHaveAttribute('href', '/proyectos/alas');
-    expect(screen.getByRole('heading', { level: 3, name: 'Alas del Norte' })).toBeInTheDocument();
+    expect(screen.getByRole('heading', { level: 3, name: 'Acme Corp' })).toBeInTheDocument();
     await userEvent.tab();
     expect(link).toHaveFocus();
     await userEvent.tab();

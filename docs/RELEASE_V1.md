@@ -29,7 +29,7 @@ pnpm pack:check
 
 ## Real-project validation: Araxos (2026-12-24)
 
-Validated with the tarball produced by `pnpm pack` from `master` at `997cfe8`, installed as `file:vendor/morse-maestro-0.1.0.tgz` in a temporary copy of the Araxos frontend (`/Users/nefer/Data/MoRSE/software/araxos-wt-ui`, branch `screens`). The Araxos working trees were not modified.
+Validated with the tarball produced by `pnpm pack` from `master` at `997cfe8`, installed as `file:vendor/morse-maestro-0.1.0.tgz` in a temporary copy of the Araxos frontend (branch `screens`). The Araxos working trees were not modified.
 
 Host versions: Next.js 16.4.5 (Turbopack, `output: standalone`), React and React DOM 19.3.0, Tailwind CSS 4.3.5, TypeScript 5.9.3, Vitest 5.1.1, Playwright 1.65.1, pnpm 11.22.0, Node 24.15.0. Araxos loads the stylesheet with `@import "@morse/maestro/styles.css" layer(maestro);` inside `@layer theme, base, maestro, app, components, utilities;`.
 
