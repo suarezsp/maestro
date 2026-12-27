@@ -24,13 +24,13 @@
 [![组件](https://img.shields.io/badge/组件-91-0f0f0f?style=for-the-badge)](docs/COMPONENTS.md)
 [![协议](https://img.shields.io/badge/协议-MIT-555555?style=for-the-badge)](LICENSE)
 
-**MIT** | React 19 | TypeScript | 91 个组件 | 447 个 CSS 令牌 | 无需 Theme Provider
+**MIT** | React 19 | TypeScript | 91 个组件 | 454 个 CSS 令牌 | 无需 Theme Provider
 
 </div>
 
 ---
 
-> **Maestro** 是由 [Morse Technologies](https://morsetechnologies.es) 开源的 React UI 组件库。项目遵循原子设计（Atomic Design），提供 **91 个支持动效与无障碍访问的组件**（34 个原子、31 个分子、26 个有机体）、**447 个 W3C DTCG 设计令牌**、内置 i18n/intl 格式化工具、表单校验以及 GSAP 动效体系，并通过清晰的子路径导出与严格的质量门禁保障可靠性。
+> **Maestro** 是由 [Morse Technologies](https://morsetechnologies.es) 开源的 React UI 组件库。项目遵循原子设计（Atomic Design），提供 **91 个支持动效与无障碍访问的组件**（34 个原子、31 个分子、26 个有机体）、**454 个 W3C DTCG 设计令牌**、内置 i18n/intl 格式化工具、表单校验以及 GSAP 动效体系，并通过清晰的子路径导出与严格的质量门禁保障可靠性。
 
 ---
 
@@ -78,7 +78,7 @@
 | **原子（Atoms）**       | 34       | `Button`、`IconButton`、`Input`、`PasswordInput`、`NumberInput`、`Select`、`Checkbox`、`Radio`、`Switch`、`Slider`、`Badge`、`Chip`、`Avatar`、`Tooltip`、`CopyButton`、`SkipLink`、`Surface`、`Text` 及动效原语                  |
 | **分子（Molecules）**   | 31       | `Field`、`Tabs`、`SegmentedControl`、`Toast`、`Menu`、`Popover`、`Card`、`Accordion`、`Pagination`、`DatePicker`、`FileUpload`、`OtpInput`、`Combobox`、`TagInput`、`Alert`、`Stepper`、`PageHeader`、`DescriptionList`           |
 | **有机体（Organisms）** | 26       | `Dialog`、`Sheet`、`Topbar`、`Sidebar`、`AppShell`、`CommandPalette`、`DataGrid`、`Table`、`Chart`、`Timeline`、`Calendar`、`TreeView`、`Form`、`NotificationCenter`、`SettingsPage`、`EmptyState`、`StateBoundary`、`DangerZone` |
-| **设计令牌**            | 447      | 12 阶 `light-dark()` 色板、语义表面与文字色、密度间距、字号与圆角，同步导出 CSS、TypeScript（`MAESTRO_TOKENS`）与 W3C DTCG JSON                                                                                                   |
+| **设计令牌**            | 454      | 12 阶 `light-dark()` 色板、语义表面与文字色、密度间距、字号与圆角，同步导出 CSS、TypeScript（`MAESTRO_TOKENS`）与 W3C DTCG JSON                                                                                                   |
 | **工具与 Hooks**        | 8 个入口 | SSR 安全的 Hooks（`useControllableState`、`useMediaQuery`、`useDebouncedValue`、`useClipboard`、`useUnsavedChanges`、`useVirtualList`）、i18n（`en` / `es`）、`Amount` / `CompactNumber`、同步/异步表单校验（含西班牙财税校验器） |
 
 ---
@@ -145,7 +145,7 @@ Maestro 在 `package.json` 中声明了 `"sideEffects": ["**/*.css"]`，并提�
 
 - **浅色与深色模式**：通过 `data-theme="light"` / `data-theme="dark"` 切换（编译产物已降级 `light-dark()`，支持主题嵌套）。
 - **密度与无障碍适配**：支持 `compact` / `comfortable` / `spacious` 三档密度、**RTL**、**减弱动效**、**高对比度**（`prefers-contrast: more`）与**强制颜色模式**（`forced-colors: active`）。
-- **447 个公共令牌**：完整文档见 [`docs/TOKENS.md`](docs/TOKENS.md)，机器可读定义见 `src/styles/tokens.dtcg.json`。
+- **454 个公共令牌**：完整文档见 [`docs/TOKENS.md`](docs/TOKENS.md)，机器可读定义见 `src/styles/tokens.dtcg.json`。
 
 ---
 

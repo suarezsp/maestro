@@ -4,7 +4,7 @@ Maestro styles every component exclusively through CSS custom properties defined
 
 ## Public Token Categories
 
-All **447** public tokens are exported as typed TypeScript names in `MAESTRO_TOKENS` (`src/styles/tokens.generated.ts`) and W3C DTCG JSON (`src/styles/tokens.dtcg.json`).
+All **454** public tokens are exported as typed TypeScript names in `MAESTRO_TOKENS` (`src/styles/tokens.generated.ts`) and W3C DTCG JSON (`src/styles/tokens.dtcg.json`).
 
 | Category                    | Prefix / Examples                                                                                                                    | Purpose                                                           |
 | --------------------------- | ------------------------------------------------------------------------------------------------------------------------------------ | ----------------------------------------------------------------- |

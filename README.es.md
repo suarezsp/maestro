@@ -24,13 +24,13 @@ Pensada para interfaces nítidas, operables por teclado y con animaciones que re
 [![Componentes](https://img.shields.io/badge/Componentes-91-0f0f0f?style=for-the-badge)](docs/COMPONENTS.md)
 [![Licencia](https://img.shields.io/badge/Licencia-MIT-555555?style=for-the-badge)](LICENSE)
 
-**MIT** | React 19 | TypeScript | 91 componentes | 447 tokens CSS | Sin theme provider obligatorio
+**MIT** | React 19 | TypeScript | 91 componentes | 454 tokens CSS | Sin theme provider obligatorio
 
 </div>
 
 ---
 
-> **Maestro** es la librería de componentes React de código abierto de [Morse Technologies](https://morsetechnologies.es). Reúne **91 componentes animados y accesibles** organizados bajo Atomic Design (34 átomos, 31 moléculas, 26 organismos), **447 tokens de diseño W3C DTCG**, internacionalización y formateadores integrados, validación de formularios y movimiento con GSAP — todo con exportaciones por subruta y controles de calidad estrictos.
+> **Maestro** es la librería de componentes React de código abierto de [Morse Technologies](https://morsetechnologies.es). Reúne **91 componentes animados y accesibles** organizados bajo Atomic Design (34 átomos, 31 moléculas, 26 organismos), **454 tokens de diseño W3C DTCG**, internacionalización y formateadores integrados, validación de formularios y movimiento con GSAP — todo con exportaciones por subruta y controles de calidad estrictos.
 
 ---
 
@@ -78,7 +78,7 @@ Todas las capturas siguientes están generadas directamente desde el showcase re
 | **Átomos**             | 34         | `Button`, `IconButton`, `Input`, `PasswordInput`, `NumberInput`, `Select`, `Checkbox`, `Radio`, `Switch`, `Slider`, `Badge`, `Chip`, `Avatar`, `Tooltip`, `CopyButton`, `SkipLink`, `Surface`, `Text`, primitivas de movimiento                            |
 | **Moléculas**          | 31         | `Field`, `Tabs`, `SegmentedControl`, `Toast`, `Menu`, `Popover`, `Card`, `Accordion`, `Pagination`, `DatePicker`, `FileUpload`, `OtpInput`, `Combobox`, `TagInput`, `Alert`, `Stepper`, `PageHeader`, `DescriptionList`                                    |
 | **Organismos**         | 26         | `Dialog`, `Sheet`, `Topbar`, `Sidebar`, `AppShell`, `CommandPalette`, `DataGrid`, `Table`, `Chart`, `Timeline`, `Calendar`, `TreeView`, `Form`, `NotificationCenter`, `SettingsPage`, `EmptyState`, `StateBoundary`, `DangerZone`                          |
-| **Tokens de diseño**   | 447        | Escalas de color de 12 pasos con `light-dark()`, superficies e ink semánticos, espaciado por densidad, tipografía y radios en CSS, TypeScript (`MAESTRO_TOKENS`) y JSON W3C DTCG                                                                           |
+| **Tokens de diseño**   | 454        | Escalas de color de 12 pasos con `light-dark()`, superficies e ink semánticos, espaciado por densidad, tipografía y radios en CSS, TypeScript (`MAESTRO_TOKENS`) y JSON W3C DTCG                                                                           |
 | **Utilidades y hooks** | 8 entradas | Hooks seguros para SSR (`useControllableState`, `useMediaQuery`, `useDebouncedValue`, `useClipboard`, `useUnsavedChanges`, `useVirtualList`), i18n (`en` / `es`), `Amount` / `CompactNumber`, validación síncrona y asíncrona (incl. validadores fiscales) |
 
 ---
@@ -145,7 +145,7 @@ Todos los componentes se estilizan exclusivamente mediante custom properties de 
 
 - **Modo claro y oscuro** con `data-theme="light"` / `data-theme="dark"` (la hoja compilada transforma `light-dark()` para que los temas anidados funcionen con precisión).
 - **Densidad ajustable** (`compact`, `comfortable`, `spacious`), **RTL**, **movimiento reducido**, **alto contraste** (`prefers-contrast: more`) y **colores forzados** (`forced-colors: active`).
-- **447 tokens públicos** documentados en [`docs/TOKENS.md`](docs/TOKENS.md) y exportados en `src/styles/tokens.dtcg.json`.
+- **454 tokens públicos** documentados en [`docs/TOKENS.md`](docs/TOKENS.md) y exportados en `src/styles/tokens.dtcg.json`.
 
 ---
 

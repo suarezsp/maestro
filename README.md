@@ -24,13 +24,13 @@ Built for crisp, keyboard-first interfaces with motion that respects your users.
 [![Components](https://img.shields.io/badge/Components-91-0f0f0f?style=for-the-badge)](docs/COMPONENTS.md)
 [![License](https://img.shields.io/badge/License-MIT-555555?style=for-the-badge)](LICENSE)
 
-**MIT** | React 19 | TypeScript | 91 components | 447 CSS tokens | Zero theme provider required
+**MIT** | React 19 | TypeScript | 91 components | 454 CSS tokens | Zero theme provider required
 
 </div>
 
 ---
 
-> **Maestro** is the open-source React UI library created by [Morse Technologies](https://morsetechnologies.es). It packages **91 animated, accessible components** following Atomic Design (34 atoms, 31 molecules, 26 organisms), **447 W3C DTCG design tokens**, built-in i18n/intl formatters, form validation, and GSAP motion — all shipped with clean subpath exports and strict quality gates.
+> **Maestro** is the open-source React UI library created by [Morse Technologies](https://morsetechnologies.es). It packages **91 animated, accessible components** following Atomic Design (34 atoms, 31 molecules, 26 organisms), **454 W3C DTCG design tokens**, built-in i18n/intl formatters, form validation, and GSAP motion — all shipped with clean subpath exports and strict quality gates.
 
 ---
 
@@ -78,7 +78,7 @@ Every screenshot below is rendered directly from Maestro's own showcase at 2× H
 | **Atoms**             | 34             | `Button`, `IconButton`, `Input`, `PasswordInput`, `NumberInput`, `Select`, `Checkbox`, `Radio`, `Switch`, `Slider`, `Badge`, `Chip`, `Avatar`, `Tooltip`, `CopyButton`, `SkipLink`, `Surface`, `Text`, motion primitives                           |
 | **Molecules**         | 31             | `Field`, `Tabs`, `SegmentedControl`, `Toast`, `Menu`, `Popover`, `Card`, `Accordion`, `Pagination`, `DatePicker`, `FileUpload`, `OtpInput`, `Combobox`, `TagInput`, `Alert`, `Stepper`, `PageHeader`, `DescriptionList`                            |
 | **Organisms**         | 26             | `Dialog`, `Sheet`, `Topbar`, `Sidebar`, `AppShell`, `CommandPalette`, `DataGrid`, `Table`, `Chart`, `Timeline`, `Calendar`, `TreeView`, `Form`, `NotificationCenter`, `SettingsPage`, `EmptyState`, `StateBoundary`, `DangerZone`                  |
-| **Design tokens**     | 447            | 12-step `light-dark()` colour scales, semantic surfaces/ink, density spacing, typography, radii, exported as CSS, TypeScript (`MAESTRO_TOKENS`), and W3C DTCG JSON                                                                                 |
+| **Design tokens**     | 454            | 12-step `light-dark()` colour scales, semantic surfaces/ink, density spacing, typography, radii, exported as CSS, TypeScript (`MAESTRO_TOKENS`), and W3C DTCG JSON                                                                                 |
 | **Utilities & hooks** | 8 entry points | SSR-safe hooks (`useControllableState`, `useMediaQuery`, `useDebouncedValue`, `useClipboard`, `useUnsavedChanges`, `useVirtualList`), i18n (`en` / `es`), `Amount` / `CompactNumber`, sync/async form validation (incl. Spanish fiscal validators) |
 
 ---
@@ -145,7 +145,7 @@ Every component is styled exclusively through CSS custom properties (enforced by
 
 - **Light & dark mode** via `data-theme="light"` / `data-theme="dark"` (compiled stylesheet lowers `light-dark()` so nested themes work cleanly).
 - **Density scaling** (`compact`, `comfortable`, `spacious`), **RTL layout**, **reduced motion**, **high contrast** (`prefers-contrast: more`), and **forced colors** (`forced-colors: active`).
-- **447 public tokens** documented in [`docs/TOKENS.md`](docs/TOKENS.md) and exported in `src/styles/tokens.dtcg.json`.
+- **454 public tokens** documented in [`docs/TOKENS.md`](docs/TOKENS.md) and exported in `src/styles/tokens.dtcg.json`.
 
 ---
 

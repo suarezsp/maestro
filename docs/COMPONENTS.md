@@ -6,20 +6,24 @@ Every component follows the Maestro design contract: tokens-only styling, zero b
 
 - **`Button` / `IconButton`**: Use for actions; use `loading` for async work and `importantAction` + `onHoldFallback` for destructive confirmation. Do not use for page navigation (use `Link`).
 - **`Input` / `Textarea` / `PasswordInput` / `NumberInput`**: Always provide a visible `label` (floating label; never placeholder-only). Pair with `Field` or `Form` for errors.
-- **`Select` / `Checkbox` / `RadioGroup` / `Switch` / `Slider`**: Native/APG keyboard maps (`Arrow` keys, `Space`, `Home`/`End`).
+- **`Select` / `Checkbox` / `RadioGroup` / `Radio` / `Switch` / `Slider` / `RangeSlider`**: Native/APG keyboard maps (`Arrow` keys, `Space`, `Home`/`End`). Use `Slider` for a single scalar value (supports magnetic `stops`); use `RangeSlider` for two-bound intervals (horizontal or vertical, optional `marks`, `minGap`).
+- **`Label` / `FieldMessage`**: Primitive form label and inline hint/error message used inside custom fields and `Field`. Pair via `htmlFor` / `id` and `aria-describedby`. Motion: none.
+- **`Icon`**: Renders registered Maestro SVG glyphs (or custom `IconSource`) with currentColor stroke and consistent bounding boxes. Do not use decorative icons without `aria-hidden`. Motion: none.
 - **`ScrollArea` / `ScrollMeter`**: Use `ScrollArea` for scrollable panels without native scrollbars; automatically keyboard-focusable when no focusable child exists.
-- **Display & Feedback**: `Badge`, `Chip`, `Avatar`, `StatusDot`, `Progress`, `Spinner`, `Skeleton`, `Tooltip`, `Kbd`, `Divider`, `Surface`, `Text`.
+- **Display & Feedback**: `Badge`, `Chip`, `Avatar`, `AvatarGroup`, `StatusDot`, `Progress`, `Spinner`, `Skeleton`, `Tooltip`, `Kbd`, `Divider`, `Surface`, `Text`. `AvatarGroup` stacks related avatars with overflow counting (provide `label` for accessibility).
+- **Text & Number Motion**: `AnimatedNumber` (tabular counting transition for KPIs/totals; do not use for rapidly streaming raw IDs), `TextSwap` (crossfade/slide replacement when short labels or status strings change), and `TextReveal` (entrance reveal for headings/hero copy). All respect `prefers-reduced-motion` and `data-motion="none"`. Motion: subtle/expressive.
 
 ## D2 — Molecules (`@morse/maestro/molecules`)
 
-- **Navigation & Selection**: `Tabs` (arrow roving, Flip indicator), `SegmentedControl` (single/multiple), `Breadcrumbs`, `Pagination` + `LoadMore`, `Stepper`, `Accordion`.
-- **Overlays & Pickers**: `Menu`, `Popover`, `Combobox`, `DatePicker`, `DateRangePicker`, `SearchField`, `TagInput`, `OtpInput`, `FileUpload`, `Rating`.
-- **Feedback & Fluid Motion**: `Alert`, `Toaster` / `toast`, `Card`, `Field`, `GooeyActions`, `GooeyMorph`, `GooeySearch` (see `docs/GOOEY.md`).
+- **Navigation & Selection**: `Tabs` (`TabList`, `Tab`, `TabPanel`; arrow roving, Flip indicator), `SegmentedControl` (single/multiple), `Breadcrumbs`, `Pagination` + `LoadMore`, `Stepper`, `Accordion`.
+- **Overlays & Pickers**: `Menu`, `AccountMenu` (avatar/name trigger bound to a `Menu` for profile, theme and sign-out actions; Escape closes and returns focus), `Popover`, `Combobox`, `DatePicker`, `DateRangePicker`, `SearchField`, `TagInput`, `OtpInput`, `FileUpload`, `DropZone` (drag-and-drop file target with click-to-browse fallback, preview and 44px remove button; do not use when a compact button suffices), `Rating`.
+- **Layout, Stacks & Controls**: `Card` + `CardStack` (swipeable/stacked card deck with keyboard/pointer controls), `ViewStack` / `View` (directional slide/fade transitions between sibling views without changing page scroll), `AutoHeight` (smoothly animates container height when content changes; respects reduced motion), `BulkBar` (contextual action bar for selected table/list rows; use with `useSelection`, Escape or clear button clears selection), `NotchPanel` + `NotchSlider` + `NotchModes` (expandable compact control surface anchored to an edge notch with continuous slider and discrete mode switcher; see `docs/GOOEY.md`).
+- **Feedback & Fluid Motion**: `Alert`, `Toaster` / `toast`, `Field`, `GooeyActions`, `GooeyMorph`, `GooeySearch` (see `docs/GOOEY.md`).
 
 ## D3 — Organisms (`@morse/maestro/organisms`)
 
-- **Overlays & Chrome**: `Dialog` (modal alertdialog/dialog with focus trap & Escape return), `Sheet` (draggable edge drawer), `Topbar`, `Sidebar`, `BottomNav`, `Toolbar`, `CommandPalette`.
-- **Data & Workflows**: `Table`, `Calendar`, `List` + `useVirtualList`, `ReorderList`, `Form` (top error summary + draft persistence), `DangerZone` (type-to-confirm + hold-to-action + dialog fallback), `EmptyState`, `StateBoundary`.
+- **Overlays & Chrome**: `Dialog` (modal alertdialog/dialog with focus trap & Escape return), `Sheet` (draggable edge drawer), `Topbar`, `Sidebar`, `BottomNav`, `Toolbar` + `ToolbarSeparator`, `CommandPalette`, `AppShell` (full application frame combining skip link, topbar, sidebar, main landmark and optional bottom nav), `NotificationCenter` (grouped inbox/activity feed with unread badge and mark-all-read), `SettingsPage` (sectioned preference rows built for keyboard-friendly forms), `ConsentBanner` (non-blocking cookie/privacy consent surface with granular category toggles; persist user choice and never trap focus).
+- **Data & Workflows**: `Table`, `DataGrid` (sortable, filterable, resizable columns with keyboard arrow resize and cell editing; use `Table` for simpler static tables), `Chart` (accessible token-themed bar/line/area charts with tabular summaries), `Calendar`, `Carousel` (scroll-snap slide carousel with prev/next buttons, 24px non-overlapping pagination dots and keyboard support), `TreeView` (hierarchical disclosure tree with roving Arrow navigation and RTL-mirrored chevrons), `List` + `useVirtualList`, `ReorderList`, `Form` (top error summary + draft persistence), `DangerZone` (type-to-confirm + hold-to-action + dialog fallback), `OnboardingChecklist` / `OnboardingTour` (step-by-step setup checklist and anchored product tour with Escape dismissal), `SwipeRow` / `PullToRefresh` (touch/pointer gesture wrappers with explicit button fallbacks for keyboard and assistive tech), `EmptyState`, `StateBoundary` + `SkeletonPreset`.
 
 ## Component Doc Template (for new components)
 
