@@ -1,5 +1,6 @@
 import type { Preview } from '@storybook/react-vite';
 import '../src/styles/index.css';
+import { StoryFrame } from './StoryFrame';
 
 const preview: Preview = {
   globalTypes: {
@@ -68,21 +69,9 @@ const preview: Preview = {
       const motion = String(context.globals.motion || 'full');
 
       return (
-        <div
-          data-theme={theme}
-          data-density={density}
-          data-motion={motion}
-          dir={dir}
-          style={{
-            background: 'var(--bg)',
-            color: 'var(--fg)',
-            minHeight: '100%',
-            padding: '24px',
-            borderRadius: 'var(--r-lg, 12px)',
-          }}
-        >
+        <StoryFrame theme={theme} density={density} dir={dir} motion={motion}>
           <Story />
-        </div>
+        </StoryFrame>
       );
     },
   ],
